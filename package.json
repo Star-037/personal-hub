@@ -1,0 +1,16 @@
+{
+  "name": "personal-hub",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "个人知识库与门户网站：拥抱AI、English-Inquisitor、杂七杂八、NewsNow实时热榜",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}
