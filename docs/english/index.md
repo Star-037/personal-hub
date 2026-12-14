@@ -2,10 +2,9 @@
 
 **English-Inquisitor** 是我的英语深度学习与“词汇拷问”专栏：不止步于背中文释义，而是不断追问一个词、一个句式在真实语境中的语气、边界与微差。
 
-## 专栏导航
+## 专栏文章
 
-- [词汇拷问录：近义词微差与地道表达](/english/nuance-notes)：把容易混用的词拉出来逐一对比。
-- [外刊精读与长难句拆解模板](/english/reading-digest)：记录高质量原版阅读中的结构与表达。
+<CategoryArticleList category="english" />
 
 ## 专栏原则
 

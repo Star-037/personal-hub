@@ -1,0 +1,38 @@
+{
+  "ai": [
+    {
+      "text": "我的 AI 日常学习与工作流实践",
+      "link": "/ai/llm-workflow",
+      "date": "2026-12-14"
+    },
+    {
+      "text": "AI Agent 与效率工具探索记录",
+      "link": "/ai/agents-and-tools",
+      "date": "2026-12-14"
+    }
+  ],
+  "english": [
+    {
+      "text": "词汇拷问录：近义词微差与地道表达",
+      "link": "/english/nuance-notes",
+      "date": "2026-12-14"
+    },
+    {
+      "text": "外刊精读与长难句拆解模板",
+      "link": "/english/reading-digest",
+      "date": "2026-12-14"
+    }
+  ],
+  "misc": [
+    {
+      "text": "日常随笔与折腾记录（开篇）",
+      "link": "/misc/life-log",
+      "date": "2026-12-14"
+    },
+    {
+      "text": "私人收藏夹与实用小技巧备忘",
+      "link": "/misc/bookmarks",
+      "date": "2026-12-14"
+    }
+  ]
+}

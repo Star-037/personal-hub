@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import articles from './articles.json' with { type: 'json' }
 
 export default defineConfig({
   lang: 'zh-CN',
@@ -30,8 +31,7 @@ export default defineConfig({
           text: '拥抱AI',
           items: [
             { text: '专栏导览', link: '/ai/' },
-            { text: '我的 AI 日常学习与工作流实践', link: '/ai/llm-workflow' },
-            { text: 'AI Agent 与效率工具探索记录', link: '/ai/agents-and-tools' }
+            ...articles.ai.map(({ text, link }) => ({ text, link }))
           ]
         }
       ],
@@ -40,8 +40,7 @@ export default defineConfig({
           text: 'English-Inquisitor',
           items: [
             { text: '专栏导览', link: '/english/' },
-            { text: '词汇拷问录：近义词微差与地道表达', link: '/english/nuance-notes' },
-            { text: '外刊精读与长难句拆解模板', link: '/english/reading-digest' }
+            ...articles.english.map(({ text, link }) => ({ text, link }))
           ]
         }
       ],
@@ -50,8 +49,7 @@ export default defineConfig({
           text: '杂七杂八',
           items: [
             { text: '专栏导览', link: '/misc/' },
-            { text: '日常随笔与折腾记录（开篇）', link: '/misc/life-log' },
-            { text: '私人收藏夹与实用小技巧备忘', link: '/misc/bookmarks' }
+            ...articles.misc.map(({ text, link }) => ({ text, link }))
           ]
         }
       ]
