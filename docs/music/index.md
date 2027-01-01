@@ -9,7 +9,8 @@ import { ref, onMounted, onBeforeUnmount } from 'vue'
 
 const tracks = [
   { title: '雨爱（伴奏）', note: '杨丞琳《雨爱》伴奏 · 320k', src: '/music/yu-ai-banzou.mp3' },
-  { title: 'Distance（伴奏）', note: 'Capper《Distance》伴奏版 · 320k', src: '/music/distance-banzou.mp3' }
+  { title: 'Distance（伴奏）', note: 'Capper《Distance》伴奏版 · 320k', src: '/music/distance-banzou.mp3' },
+  { title: '想和你结婚圣诞夜里（伴奏）', note: 'KWOK · 带backup带和声', src: '/music/shengdan-yeli-banzou.mp3' }
 ]
 
 const audio = ref(null)
