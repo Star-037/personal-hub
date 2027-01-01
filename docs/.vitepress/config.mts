@@ -22,7 +22,8 @@ export default defineConfig({
       { text: '拥抱AI', link: '/ai/', activeMatch: '/ai/' },
       { text: 'English-Inquisitor', link: '/english/', activeMatch: '/english/' },
       { text: '杂七杂八', link: '/misc/', activeMatch: '/misc/' },
-      { text: '实时热榜', link: '/newsnow/', activeMatch: '/newsnow/' }
+      { text: '实时热榜', link: '/newsnow/', activeMatch: '/newsnow/' },
+      { text: '氛围音乐', link: '/music/', activeMatch: '/music/' }
     ],
 
     sidebar: {
